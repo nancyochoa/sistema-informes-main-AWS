@@ -7,6 +7,10 @@ const datosConexion = () => ({
   user: process.env.BD_USUARIO || 'root',
   password: process.env.BD_CLAVE || '',
   charset: 'utf8mb4',
+  // MySQL 8 usa caching_sha2_password: sin TLS, mysql2 necesita la clave pública
+  // RSA del servidor para cifrar la contraseña. Se permite porque en Docker la
+  // app y la BD hablan por la red interna (el puerto 3306 no está publicado).
+  allowPublicKeyRetrieval: true,
 });
 
 const crearPool = () => mysql.createPool({
