@@ -37,7 +37,9 @@ services:
       BD_USUARIO: informes_app
       BD_CLAVE: ${BD_CLAVE:?Define BD_CLAVE en .env}
     ports:
-      - "3000:3000"
+      # Caddy termina HTTPS en la misma instancia y reenvía a 127.0.0.1:3000.
+      # Así el puerto 3000 no queda expuesto a Internet.
+      - "127.0.0.1:3000:3000"
     volumes:
       - fotos_productos:/app/backend/subidas
 

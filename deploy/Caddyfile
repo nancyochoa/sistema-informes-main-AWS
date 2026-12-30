@@ -1,0 +1,10 @@
+# Copia este archivo a /etc/caddy/Caddyfile en la instancia y sustituye la IP
+# por la IP ESTÁTICA PÚBLICA de Lightsail (los puntos se cambian por guiones).
+# Ejemplo: si la IP es 54.12.34.56, el host es informes-54-12-34-56.nip.io.
+# nip.io resuelve ese nombre a la IP automáticamente y Caddy obtiene y renueva
+# un certificado de Let's Encrypt sin que tengas que comprar un dominio.
+# Si Let's Encrypt limita temporalmente nip.io, cambia .nip.io por .sslip.io.
+informes-TU-IP-PUBLICA.nip.io {
+	encode gzip
+	reverse_proxy 127.0.0.1:3000
+}
