@@ -46,6 +46,10 @@ La guía de [AWS Lightsail con Docker Compose](./docs/aws-lightsail.md) prepara
 una instancia para servir el frontend y la API junto con MySQL. Para uso real,
 configura HTTPS y backups antes de ingresar datos.
 
+El documento [Propuesta e implementación en la nube (Free Tier)](./docs/propuesta-nube-free-tier.md)
+resume la justificación del proveedor, la arquitectura, el aprovisionamiento y
+las evidencias del despliegue en AWS Lightsail.
+
 ## Pruebas
 
 - **Automáticas:** en `backend`, `npm test`. No usan MySQL ni tocan tus datos.
