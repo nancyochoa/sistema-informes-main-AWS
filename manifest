@@ -1,0 +1,11 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "sistema-informes",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "sistema-informes",
+  "start_url": "https://sistema-informes-aws-32-198-164-101.nip.io/#ingresos-aws-32-198-164-101.nip.io/#pagos",
+  "theme_color": "#281250"
+}
